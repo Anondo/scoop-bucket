@@ -1,0 +1,22 @@
+{
+    "version": "0.1.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/Anondo/k8ui/releases/download/v0.1.0/k8ui_0.1.0_windows_amd64.zip",
+            "bin": [
+                "k8ui.exe"
+            ],
+            "hash": "30004c936064803fa2bce0472240bbc9814516a3840780bf3843df8cf9a5af78"
+        },
+        "arm64": {
+            "url": "https://github.com/Anondo/k8ui/releases/download/v0.1.0/k8ui_0.1.0_windows_arm64.zip",
+            "bin": [
+                "k8ui.exe"
+            ],
+            "hash": "f4e88237ae28c5a1e19ba4f22089cb53072a864a22f73ae86338ea2328edcfd8"
+        }
+    },
+    "homepage": "https://github.com/Anondo/k8ui",
+    "license": "MIT",
+    "description": "A friendly terminal dashboard for your Kubernetes clusters."
+}
